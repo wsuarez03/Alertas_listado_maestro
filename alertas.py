@@ -26,6 +26,9 @@ EXCEL_URL = "https://valserindustriales-my.sharepoint.com/personal/sst_valserind
 
 CORREOS_DESTINO = [
     "Tecnicodeservicios@valserindustriales.com",
+    "asesorcomercial@valserindustriales.com",
+    "sst@valserindustriales.com",
+    "proyectos@valserindustriales.com",
 ]
 
 SMTP_SERVER = "smtp.gmail.com"
